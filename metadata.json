@@ -1,0 +1,6 @@
+{
+  "name": "Swara Studio — Ubah Teks ke Suara AI",
+  "description": "Studio teks ke suara berbasis AI untuk narasi pembicara tunggal dan dialog dua pembicara dengan kontrol gaya vokal dan ekspor WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
